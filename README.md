@@ -4,7 +4,7 @@ A Biorouter extension for Tamarind Bio.
 
 Read Tamarind Bio tools, jobs, files and results, and make writes that Biorouter asks you to approve. Your key goes only to app.tamarind.bio.
 
-Current version: **0.2.2**
+Current version: **0.2.3**
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.1.0. Install it from BAAM in Biorouter, or from a file:
